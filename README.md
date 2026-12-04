@@ -2,11 +2,6 @@
 
 An all-wheel-drive RC drift car controlled from a phone over WiFi. The ESP32 runs its own WiFi network and web control page, and sends distance and temperature readings back to the phone in real time.
 
-## Demo
-[Watch the demo video]([https://youtu.be/XXXX](https://youtube.com/shorts/Cx35SUyRFyM?feature=share))
-
-![Finished car](images/car-final.jpg)
-
 ## Features
 - Phone control with no router or app: the ESP32 creates a WiFi access point (`DRIFT-CAR`) and serves a web page at `192.168.4.1`.
 - Real-time control over WebSocket: drive (reverse/stop/forward) and steering (-100 to +100).
